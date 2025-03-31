@@ -1,9 +1,9 @@
-
 import React, { useState } from 'react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Card, CardContent } from '@/components/ui/card';
 import { Dialog, DialogContent, DialogTrigger } from '@/components/ui/dialog';
 import { Image, Play, Calendar } from 'lucide-react';
+import BookOpen from '@/components/ui/BookOpen';
 
 // Sample data - would be replaced with actual content
 const photos = [
