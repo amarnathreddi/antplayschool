@@ -1,11 +1,13 @@
 
 import React, { useState } from 'react';
 import { Outlet, Link, NavLink } from 'react-router-dom';
-import { Menu, X, Phone, Mail, Facebook, Instagram, Youtube, MessageSquare } from 'lucide-react';
+import { Menu, X, Facebook, Instagram, Youtube, MessageSquare } from 'lucide-react';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { Button } from '@/components/ui/button';
 import CookieConsent from './CookieConsent';
 import ScrollToTop from './ScrollToTop';
+import Phone from '@/components/ui/Phone';
+import Mail from '@/components/ui/Mail';
 
 const navLinks = [
   { path: '/', label: 'Home' },
@@ -49,11 +51,6 @@ const Layout = () => {
                 {link.label}
               </NavLink>
             ))}
-            <Link to="/admin">
-              <Button variant="outline" size="sm" className="ml-4 border-preschool-blue text-preschool-blue hover:bg-preschool-blue hover:text-white">
-                Admin Login
-              </Button>
-            </Link>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -82,15 +79,6 @@ const Layout = () => {
                   </NavLink>
                 </li>
               ))}
-              <li>
-                <Link 
-                  to="/admin"
-                  className="block py-2 text-preschool-blue font-medium"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Admin Login
-                </Link>
-              </li>
             </ul>
           </nav>
         )}
@@ -107,13 +95,13 @@ const Layout = () => {
               <h3 className="text-xl font-display mb-4">Ant Play School</h3>
               <p className="mb-4">Grow Little By Little</p>
               <div className="flex space-x-4 mt-6">
-                <a href="#" className="hover:text-preschool-yellow transition-colors">
+                <a href="https://www.facebook.com/antplayschool" target="_blank" rel="noopener noreferrer" className="hover:text-preschool-yellow transition-colors">
                   <Facebook size={24} />
                 </a>
-                <a href="#" className="hover:text-preschool-yellow transition-colors">
+                <a href="https://www.instagram.com/antplayschool/" target="_blank" rel="noopener noreferrer" className="hover:text-preschool-yellow transition-colors">
                   <Instagram size={24} />
                 </a>
-                <a href="#" className="hover:text-preschool-yellow transition-colors">
+                <a href="https://www.youtube.com/@ANTPLAYSCHOOL" target="_blank" rel="noopener noreferrer" className="hover:text-preschool-yellow transition-colors">
                   <Youtube size={24} />
                 </a>
               </div>
@@ -124,16 +112,15 @@ const Layout = () => {
               <div className="space-y-3">
                 <div className="flex items-center">
                   <Phone size={18} className="mr-2" />
-                  <span>+91 9876543210</span>
+                  <span>+91 9492766246</span>
                 </div>
                 <div className="flex items-center">
                   <Mail size={18} className="mr-2" />
                   <span>antplayschool@gmail.com</span>
                 </div>
                 <address className="not-italic">
-                  123 Education Street, Learning City, 
-                  <br />
-                  State - 500001
+                  ANT PLAY SCHOOL NEAR POWER OFFICE ROAD,BURNPET<br />
+                  Andhra Pradesh, NARASARAOPET, 522601
                 </address>
               </div>
             </div>
@@ -163,7 +150,7 @@ const Layout = () => {
       
       {/* Quick Chat WhatsApp Button */}
       <a 
-        href="https://wa.me/919876543210" 
+        href="https://wa.me/919492766246" 
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-colors z-40"

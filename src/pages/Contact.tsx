@@ -6,7 +6,9 @@ import * as z from 'zod';
 import { useToast } from '@/hooks/use-toast';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Youtube } from 'lucide-react';
+import { MapPin, Clock, Facebook, Instagram, Youtube } from 'lucide-react';
+import Phone from '@/components/ui/Phone';
+import Mail from '@/components/ui/Mail';
 import {
   Form,
   FormControl,
@@ -200,8 +202,8 @@ const Contact = () => {
                       <div>
                         <p className="font-medium">Address</p>
                         <address className="not-italic text-gray-600">
-                          123 Education Street, Learning City,<br />
-                          State - 500001
+                          ANT PLAY SCHOOL NEAR POWER OFFICE ROAD,BURNPET<br />
+                          Andhra Pradesh, NARASARAOPET, 522601
                         </address>
                       </div>
                     </div>
@@ -212,7 +214,7 @@ const Contact = () => {
                       </span>
                       <div>
                         <p className="font-medium">Phone</p>
-                        <p className="text-gray-600">+91 9876543210</p>
+                        <p className="text-gray-600">+91 9492766246</p>
                       </div>
                     </div>
                     
@@ -232,8 +234,7 @@ const Contact = () => {
                       </span>
                       <div>
                         <p className="font-medium">Office Hours</p>
-                        <p className="text-gray-600">Monday to Friday: 8:30 AM - 4:30 PM</p>
-                        <p className="text-gray-600">Saturday: 9:00 AM - 12:00 PM</p>
+                        <p className="text-gray-600">Monday to Saturday: 09:00 AM - 04:30 PM</p>
                         <p className="text-gray-600">Sunday: Closed</p>
                       </div>
                     </div>
@@ -241,13 +242,13 @@ const Contact = () => {
                     <div>
                       <p className="font-medium mb-2">Connect With Us</p>
                       <div className="flex space-x-4">
-                        <a href="#" className="text-preschool-blue hover:text-blue-700 transition-colors">
+                        <a href="https://www.facebook.com/antplayschool" target="_blank" rel="noopener noreferrer" className="text-preschool-blue hover:text-blue-700 transition-colors">
                           <Facebook size={24} />
                         </a>
-                        <a href="#" className="text-preschool-pink hover:text-pink-700 transition-colors">
+                        <a href="https://www.instagram.com/antplayschool/" target="_blank" rel="noopener noreferrer" className="text-preschool-pink hover:text-pink-700 transition-colors">
                           <Instagram size={24} />
                         </a>
-                        <a href="#" className="text-preschool-red hover:text-red-700 transition-colors">
+                        <a href="https://www.youtube.com/@ANTPLAYSCHOOL" target="_blank" rel="noopener noreferrer" className="text-preschool-red hover:text-red-700 transition-colors">
                           <Youtube size={24} />
                         </a>
                       </div>
@@ -274,7 +275,7 @@ const Contact = () => {
           
           <div className="rounded-lg overflow-hidden shadow-lg">
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.2986736989583!2d-74.00883837679032!3d40.72962921335049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25990e23d7e23%3A0x7f7396f3a6fb3893!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1623844338340!5m2!1sen!2sin" 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.8087744662657!2d80.04983917596169!3d16.236310433813795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a88b40a6d8b91%3A0x3d64c055b1d0c2e5!2sNarasaraopet%2C%20Andhra%20Pradesh%20522601!5e0!3m2!1sen!2sin!4v1689557372650!5m2!1sen!2sin" 
               width="100%" 
               height="450" 
               style={{ border: 0 }}
