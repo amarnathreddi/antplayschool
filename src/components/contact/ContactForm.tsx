@@ -17,6 +17,12 @@ import {
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import emailjs from 'emailjs-com';
+
+// EmailJS configuration
+const EMAILJS_SERVICE_ID = "service_gmail";
+const EMAILJS_TEMPLATE_ID = "template_contact";
+const EMAILJS_USER_ID = "PzrwTHBoDvj6e28_0";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name is required" }),
@@ -44,16 +50,36 @@ const ContactForm = () => {
   const onSubmit = (values: z.infer<typeof formSchema>) => {
     setSubmitting(true);
     
-    // Simulate form submission
-    setTimeout(() => {
-      console.log(values);
-      setSubmitting(false);
-      toast({
-        title: "Message Sent",
-        description: "Thank you for your message. We'll get back to you soon!",
+    // Prepare email data
+    const templateParams = {
+      to_email: "antplayschool@gmail.com",
+      from_name: values.name,
+      from_email: values.email,
+      from_phone: values.phone,
+      subject: values.subject,
+      message: values.message,
+    };
+
+    // Send email using EmailJS
+    emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams, EMAILJS_USER_ID)
+      .then((response) => {
+        console.log("Email sent successfully:", response);
+        setSubmitting(false);
+        toast({
+          title: "Message Sent",
+          description: "Thank you for your message. We'll get back to you soon!",
+        });
+        form.reset();
+      })
+      .catch((error) => {
+        console.error("Email sending failed:", error);
+        setSubmitting(false);
+        toast({
+          title: "Message Failed",
+          description: "There was an error sending your message. Please try again later.",
+          variant: "destructive"
+        });
       });
-      form.reset();
-    }, 1500);
   };
 
   return (
