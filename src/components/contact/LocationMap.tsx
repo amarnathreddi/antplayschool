@@ -16,7 +16,7 @@ const LocationMap = () => {
         
         <div className="rounded-lg overflow-hidden shadow-lg">
           <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.8087744662657!2d80.04983917596169!3d16.236310433813795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a88b40a6d8b91%3A0x3d64c055b1d0c2e5!2sNarasaraopet%2C%20Andhra%20Pradesh%20522601!5e0!3m2!1sen!2sin!4v1689557372650!5m2!1sen!2sin" 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3834.5033607838364!2d80.05082392335814!3d16.242568836654725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTbCsDE0JzMzLjIiTiA4MMKwMDMnMTAuOSJF!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin" 
             width="100%" 
             height="450" 
             style={{ border: 0 }}
